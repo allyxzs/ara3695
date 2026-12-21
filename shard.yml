@@ -1,0 +1,10 @@
+name: ara3695
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Place Memory & Travel Journals Route Planner — plans a route over journal places from your own distance and pace: moving time, stops and overall pace (no external map or navigation) (ARA 3695, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3695:
+    main: src/main.cr
